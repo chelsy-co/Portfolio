@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I am a Biomedical Engineering student with a minor in Business at Cornell University, interested in medical device R&D. My interests include medical device design, microfluidics, and cardiovascular engineering. I am seeking opportunities to gain hands-on industry experience in medical device research and development and contribute to innovative healthcare technologies.
