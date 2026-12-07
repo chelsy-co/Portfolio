@@ -10,7 +10,7 @@ imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tub
 ---
 
 ## Executive Summary 
-The Ithaca community is planning to construct a lightweight pedestrian bridge across a narrow gorge. The bridge must support pedestrians safely while minimizing the amount of material used in its construction. I designed a three-panel Warren truss with inclined end posts and two verticals in 6061-T6 aluminum round tube. Based on the project requirements, I designed the bridge to span 12 m, is 2.0 m tall, and uses two identical trusses that are 2.0 m apart. The truss is pin-jointed and symmetic about midspan. Every diagonal is 45° from vertical. Table of final design specificities below: 
+The Ithaca community is planning to construct a lightweight pedestrian bridge across a narrow gorge. The bridge must support pedestrians safely while minimizing the amount of material used in its construction. I designed a three-panel Warren truss with inclined end posts and two verticals in 6061-T6 aluminum round tube. Based on the project requirements, I designed the bridge to span 12 m, is 2.0 m tall, and uses two identical trusses that are 2.0 m apart. The truss is pin-jointed and symmetric about midspan. Every diagonal is 45° from vertical. Table of final design specificities below: 
 
 | Requirement | Specification | My Design |
 |---|---|---|
@@ -43,7 +43,7 @@ I compared multiple bridge designs and material choices. Although the final desi
 
 **Brief Comparison of Design Iterations**
 
->With some quick Google searching, I found that generally, Pratt truss and Warren truss designs were good for pedestrian bridges. I started from a Pratt truss (as seen with the top left truss sketch) and then compared Howe and Warren layouts of 3 to 6 panels. My first criteria was making sure that i minimized members while having enough to be stable. Haveing fewer, longer members for a short, lightly loaded span is sufficient. The six-panel Pratt has 21 members while the Warren layouts have 11 to 15 which is much fewer, so I decided to focus on a a Warren design. I then looked into how A Warren layout with V-shaped diagonals puts diagonals alternately in tension and compression, but with load only on the bottom chord, the outer diagonals carry tension and the end posts carry compression, which is a clean load path. I then decided to add in 2 vertical members because without verticals, the top chord is a 4 m compression member. In theory, that needs a large tube, so adding two verticals between the horizontal members splits it into 2 m pieces. The verticals carry almost no force, but they cut the weight of the chord more than they cost.
+>With some quick Google searching, I found that generally, Pratt truss and Warren truss designs were good for pedestrian bridges. I started from a Pratt truss (as seen with the top left truss sketch) and then compared Howe and Warren layouts of 3 to 6 panels. My first criteria was making sure that i minimized members while having enough to be stable. Having fewer, longer members for a short, lightly loaded span is sufficient. The six-panel Pratt has 21 members while the Warren layouts have 11 to 15 which is much fewer, so I decided to focus on a Warren design. I then looked into how A Warren layout with V-shaped diagonals puts diagonals alternately in tension and compression, but with load only on the bottom chord, the outer diagonals carry tension and the end posts carry compression, which is a clean load path. I then decided to add in 2 vertical members because without verticals, the top chord is a 4 m compression member. In theory, that needs a large tube, so adding two verticals between the horizontal members splits it into 2 m pieces. The verticals carry almost no force, but they cut the weight of the chord more than they cost.
 
 ## Final Proposed Truss Geometry
 
@@ -115,6 +115,33 @@ Uniform load along each truss (span 12 m):
 >I chose circular hollow sections. A tube buckles equally in all directions, and it gives the largest second moment of area per unit of material. 
 
 ## Stress Analysis and Factor of Safety Verification
+>To verify the structural safety under the 30 kN total live load (15 kN per truss) plus self-weight (with a 10% joint allowance), I checked each member against both axial yielding using 6061-T6 aluminum properties ($\sigma_y = 240\text{ MPa}$, $E = 70\text{ GPa}$):
+- Axial Stress ($\sigma = |N| / A$):** I divided member forces ($N$) from the structural analysis by each member's cross-sectional area ($A$) and checked against the yield strength ($\sigma_y = 240\text{ MPa}$).
+- Governing Factor of Safety ($\text{FS} = 2.26$):** When comparing allowable stress against calculated member stress gives a minimum factor of safety of **2.26**, which clears the required **2.0** threshold.
+- Serviceability / Deflection ($\delta_{\max} = 10.22\text{ mm}$):** My calculated unit-load deflection at midspan is **10.22 mm**, which is below the **25 mm** limit. *(Buckling is excluded from this calculation check since it has not been covered yet.)*
+
+| Check Type | Criterion / Limit | Design Result | Status |
+|---|---|---|---|
+| **Axial Stress / Yielding** | $\sigma \le 240\text{ MPa}$ (6061-T6) | Governing $\text{FS} = 2.26$ | Pass ($\ge 2.0$) |
+| **Midspan Deflection** | $\delta_{\max} \le 25\text{ mm}$ | $10.22\text{ mm}$ (unit-load method) | Pass ($\le 25\text{ mm}$) |
+
+## Comparison of Design Iterations
+
+I compared truss layouts and material choices based on member count, structural simplicity, deflection, and total weight:
+
+| Option / Iteration | Key Details | Pros | Trade-offs |
+|---|---|---|---|
+| **Pratt Truss (up to 6 panels)** | Diagonals + verticals; up to 21 members | Familiar truss layout | More members and joints for a 12 m span |
+| **Warren Truss (3–6 panels, no verticals)** | 11–15 members; 4 m top-chord segments | Fewer members, straightforward geometry | Longer 4 m top-chord segments |
+| **A992 Steel Equivalent** | Same truss layout in steel ($\sigma_y = 345\text{ MPa}$, $E = 200\text{ GPa}$, $\rho = 7860\text{ kg/m}^3$) | Higher stiffness ($E$) and yield strength | ~2.7× heavier due to higher density ($\rho$) |
+| **Final: 3-Panel Warren + 2 Verticals (6061-T6 CHS)** | 12 m span, 2.0 m height, round tubes, **80.3 kg** total | Clean load path, $\text{FS} = 2.26$, $\delta = 10.22\text{ mm}$ | Slightly above bare-minimum theoretical weight, but meets all targets |
+
+### Why This Final Design Wins
+
+The **3-panel Warren truss with two verticals** in **6061-T6 circular hollow sections** keeps the member count manageable, maintains a **2.26 factor of safety**, keeps midspan deflection at **10.22 mm**, and totals **80.3 kg** across both trusses (including the 10% joint allowance). Buckling will be a key practical check to evaluate once covered in class.
+
+
+
 
 
 
