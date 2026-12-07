@@ -194,6 +194,13 @@ Self-weight at A = 18.3 + 19.3 = 37.6 N
 
 >Summing over all members gives 0.396 kN per truss and 0.791 kN for the bridge (about 2.6 % of the live load).
 
-### Final Design Reflection
+### Final Design Reflection and Engineering Recommendations
 
-My 3-panel Warren truss with two verticals in 6061-T6 circular hollow sections keeps the member count now, while maintaining a 2.26 factor of safety, keeps midspan deflection at 10.22 mm, and totals 80.3 kg across both trusses (including the 10% joint allowance). 
+My 3-panel Warren truss with two verticals in 6061-T6 circular hollow sections keeps the member count low, while maintaining a 2.26 factor of safety, keeps midspan deflection at 10.22 mm, and totals 80.3 kg across both trusses (including the 10% joint allowance). 
+
+Beyond the calculations that I have already provided, I would evaluate compression buckling to verify critical buckling loads for all compression members—especially the top chord and the inclined end posts.
+I would also look more into the specificities of the pin Connections as my current mass estimate includes a 10% allowance for joints, but further analysis could make this more accurate. 
+
+<div style="border: 1.5px solid #333; border-radius: 6px; padding: 12px 16px; margin: 16px 0; background-color: #f8f9fa;">
+  <strong>Final Design Summary:</strong> 3-panel Warren truss with two verticals (6061-T6 aluminum CHS) | Governing FS = <strong>2.26</strong> (≥ 2.0) | Max midspan deflection = <strong>10.22 mm</strong> (≤ 25 mm) | Total bridge mass = <strong>80.3 kg</strong>.
+</div>
