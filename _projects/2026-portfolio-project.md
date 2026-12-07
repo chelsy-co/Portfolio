@@ -116,14 +116,14 @@ Uniform load along each truss (span 12 m):
 
 ## Stress Analysis and Factor of Safety Verification
 >To verify the structural safety under the 30 kN total live load (15 kN per truss) plus self-weight (with a 10% joint allowance), I checked each member against both axial yielding using 6061-T6 aluminum properties ($\sigma_y = 240\text{ MPa}$, $E = 70\text{ GPa}$):
-- Axial Stress ($\sigma = |N| / A$):** I divided member forces ($N$) from the structural analysis by each member's cross-sectional area ($A$) and checked against the yield strength ($\sigma_y = 240\text{ MPa}$).
-- Governing Factor of Safety ($\text{FS} = 2.26$):** When comparing allowable stress against calculated member stress gives a minimum factor of safety of **2.26**, which clears the required **2.0** threshold.
-- Serviceability / Deflection ($\delta_{\max} = 10.22\text{ mm}$):** My calculated unit-load deflection at midspan is **10.22 mm**, which is below the **25 mm** limit. *(Buckling is excluded from this calculation check since it has not been covered yet.)*
+* **Axial Stress (σ = N / A):** I divided member forces (N) from the structural analysis by each member's cross-sectional area (A) and checked against the yield strength (σy = 240 MPa).
+* **Governing Factor of Safety (FS = 2.26):** Comparing allowable stress against calculated member stress gives a minimum factor of safety of **2.26**, which clears the required **2.0** threshold.
+* **Serviceability / Deflection (δmax = 10.22 mm):** My calculated unit-load deflection at midspan is **10.22 mm**, which is below the **25 mm** limit. *(Buckling is excluded from this calculation check since it has not been covered yet, though it is an important practical consideration.)*
 
 | Check Type | Criterion / Limit | Design Result | Status |
 |---|---|---|---|
-| **Axial Stress / Yielding** | $\sigma \le 240\text{ MPa}$ (6061-T6) | Governing $\text{FS} = 2.26$ | Pass ($\ge 2.0$) |
-| **Midspan Deflection** | $\delta_{\max} \le 25\text{ mm}$ | $10.22\text{ mm}$ (unit-load method) | Pass ($\le 25\text{ mm}$) |
+| **Axial Stress / Yielding** | σ ≤ 240 MPa (6061-T6) | Governing FS = 2.26 | Pass (≥ 2.0) |
+| **Midspan Deflection** | δmax ≤ 25 mm | 10.22 mm (unit-load method) | Pass (≤ 25 mm) |
 
 ## Comparison of Design Iterations
 
@@ -133,16 +133,8 @@ I compared truss layouts and material choices based on member count, structural 
 |---|---|---|---|
 | **Pratt Truss (up to 6 panels)** | Diagonals + verticals; up to 21 members | Familiar truss layout | More members and joints for a 12 m span |
 | **Warren Truss (3–6 panels, no verticals)** | 11–15 members; 4 m top-chord segments | Fewer members, straightforward geometry | Longer 4 m top-chord segments |
-| **A992 Steel Equivalent** | Same truss layout in steel ($\sigma_y = 345\text{ MPa}$, $E = 200\text{ GPa}$, $\rho = 7860\text{ kg/m}^3$) | Higher stiffness ($E$) and yield strength | ~2.7× heavier due to higher density ($\rho$) |
-| **Final: 3-Panel Warren + 2 Verticals (6061-T6 CHS)** | 12 m span, 2.0 m height, round tubes, **80.3 kg** total | Clean load path, $\text{FS} = 2.26$, $\delta = 10.22\text{ mm}$ | Slightly above bare-minimum theoretical weight, but meets all targets |
-
-### Why This Final Design Wins
-
-The **3-panel Warren truss with two verticals** in **6061-T6 circular hollow sections** keeps the member count manageable, maintains a **2.26 factor of safety**, keeps midspan deflection at **10.22 mm**, and totals **80.3 kg** across both trusses (including the 10% joint allowance). Buckling will be a key practical check to evaluate once covered in class.
-
-
-
-
+| **A992 Steel Equivalent** | Same truss layout in steel (σy = 345 MPa, E = 200 GPa, ρ = 7860 kg/m³) | Higher stiffness (E) and yield strength | ~2.7× heavier due to higher density (ρ) |
+| **Final: 3-Panel Warren + 2 Verticals (6061-T6 CHS)** | 12 m span, 2.0 m height, round tubes, **80.3 kg** total | Clean load path, FS = 2.26, δ = 10.22 mm | Slightly above bare-minimum theoretical weight, but meets all targets |
 
 
 ## Vertical Deflection 
@@ -207,3 +199,7 @@ Self-weight at A = 18.3 + 19.3 = 37.6 N
 >Summing over all members gives 0.396 kN per truss and 0.791 kN for the bridge (about 2.6 % of the live load).
 
 ## Comparison of design iterations
+
+### Final Design Reflection
+
+My 3-panel Warren truss with two verticals** in 6061-T6 circular hollow sections keeps the member count now, while maintaining a 2.26 factor of safety, keeps midspan deflection at 10.22 mm, and totals 80.3 kg across both trusses (including the 10% joint allowance). 
