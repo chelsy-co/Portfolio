@@ -45,10 +45,10 @@ I compared multiple bridge designs and material choices. Although the final desi
 
 >With some quick Google searching, I found that generally, Pratt truss and Warren truss designs were good for pedestrian bridges. I started from a Pratt truss (as seen with the top left truss sketch) and then compared Howe and Warren layouts of 3 to 6 panels. My first criteria was making sure that i minimized members while having enough to be stable. Having fewer, longer members for a short, lightly loaded span is sufficient. The six-panel Pratt has 21 members while the Warren layouts have 11 to 15 which is much fewer, so I decided to focus on a Warren design. I then looked into how A Warren layout with V-shaped diagonals puts diagonals alternately in tension and compression, but with load only on the bottom chord, the outer diagonals carry tension and the end posts carry compression, which is a clean load path. I then decided to add in 2 vertical members because without verticals, the top chord is a 4 m compression member. In theory, that needs a large tube, so adding two verticals between the horizontal members splits it into 2 m pieces. The verticals carry almost no force, but they cut the weight of the chord more than they cost.
 
-| Option / Iteration | Key Details | Pros | Trade-offs |
+| Iteration | Key Details | Pros | Trade-offs |
 |---|---|---|---|
-| Pratt Truss | Up to 21 members | Familiar truss layout | More members and joints for a 12 m span |
-| Warren Truss (no verticals) | 11–15 members; 4 m top-chord segments | Fewer members, straightforward geometry | Longer 4 m top-chord segments |
+| Pratt Truss | Up to 21 members | Common truss layout for this purpose | More members and joints for a 12 m span |
+| Warren Truss (no verticals) | 11–15 members | Fewer members, straightforward geometry | Longer 4 m top-chord segments |
 | A992 Steel Equivalent | Same truss layout in steel (σy = 345 MPa, E = 200 GPa, ρ = 7860 kg/m³) | Higher stiffness (E) and yield strength | ~2.7× heavier due to higher density (ρ) |
 | Final: 3-Panel Warren + 2 Verticals (6061-T6 CHS) | 12 m span, 2.0 m height, round tubes, 80.3 kg total | Clean load path, FS = 2.26, δ = 10.22 mm | Slightly above bare-minimum theoretical weight, but meets all targets |
 
