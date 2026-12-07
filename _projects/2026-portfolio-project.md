@@ -72,6 +72,7 @@ Uniform load along each truss (span 12 m):
 >By symmetry: Ay = Iy = 15 / 2 = 7.5 kN
 
 **Method of joints (live load only)**
+image: /assets/images/method_of_joints.jpeg
 ![Method of joints](/assets/images/method_of_joints.jpeg)
 <small>*Figure 4: Method of joints calculations with live-load joint loads of 2.5 kN at A and I and 5.0 kN at C and F.*</small>
 
