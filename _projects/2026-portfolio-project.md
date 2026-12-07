@@ -196,4 +196,4 @@ Self-weight at A = 18.3 + 19.3 = 37.6 N
 
 ### Final Design Reflection
 
-My 3-panel Warren truss with two verticals** in 6061-T6 circular hollow sections keeps the member count now, while maintaining a 2.26 factor of safety, keeps midspan deflection at 10.22 mm, and totals 80.3 kg across both trusses (including the 10% joint allowance). 
+My 3-panel Warren truss with two verticals in 6061-T6 circular hollow sections keeps the member count now, while maintaining a 2.26 factor of safety, keeps midspan deflection at 10.22 mm, and totals 80.3 kg across both trusses (including the 10% joint allowance). 
