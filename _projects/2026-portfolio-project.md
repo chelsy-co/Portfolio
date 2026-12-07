@@ -39,7 +39,11 @@ I compared multiple bridge designs and material choices. Although the final desi
 
 ![Four initial truss sketches]({{ '/assets/images/Proposed_trusses.png' | relative_url }})
 
-<small>*Figure 1: Proposed trusses span 12 m and are 2.0 m in height.*</small>
+<small>*Figure 1: Proposed trusses. Each spans 12 m and are 2.0 m in height.*</small>
+
+**Brief Comparison of Design Iterations**
+
+>With some quick Google searching, I found that generally, Pratt truss and Warren truss designs were good for pedestrian bridges. I started from a Pratt truss (as seen with the top left truss sketch) and then compared Howe and Warren layouts of 3 to 6 panels. My first criteria was making sure that i minimized members while having enough to be stable. Haveing fewer, longer members for a short, lightly loaded span is sufficient. The six-panel Pratt has 21 members while the Warren layouts have 11 to 15 which is much fewer, so I decided to focus on a a Warren design. I then looked into how A Warren layout with V-shaped diagonals puts diagonals alternately in tension and compression, but with load only on the bottom chord, the outer diagonals carry tension and the end posts carry compression, which is a clean load path. I then decided to add in 2 vertical members because without verticals, the top chord is a 4 m compression member. In theory, that needs a large tube, so adding two verticals between the horizontal members splits it into 2 m pieces. The verticals carry almost no force, but they cut the weight of the chord more than they cost.
 
 ## Final Proposed Truss Geometry
 
