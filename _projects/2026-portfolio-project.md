@@ -120,14 +120,14 @@ Uniform load along each truss (span 12 m):
 * **Governing Factor of Safety (FS = 2.26):** Comparing allowable stress against calculated member stress gives a minimum factor of safety of 2.26, which clears the required 2.0 threshold.
 * **Serviceability / Deflection (δmax = 10.22 mm):** My calculated unit-load deflection at midspan is 10.22 mm, which is below the 25 mm limit (I excluded buckling from my calculations because we have not covered it in class yet)
 
-| Check Type | Criterion / Limit | Design Result | Status |
+| Check Type | Criterion / Limit | Design Result | Passes criteria? |
 |---|---|---|---|
-| **Axial Stress / Yielding** | σ ≤ 240 MPa (6061-T6) | Governing FS = 2.26 | Pass (≥ 2.0) |
-| **Midspan Deflection** | δmax ≤ 25 mm | 10.22 mm (unit-load method) | Pass (≤ 25 mm) |
+| **Axial Stress / Yielding** | σ ≤ 240 MPa (6061-T6) | Governing FS = 2.26 | Yes! (≥ 2.0) |
+| **Midspan Deflection** | δmax ≤ 25 mm | 10.22 mm (unit-load method) | Yes! (≤ 25 mm) |
 
 ## Comparison of Design Iterations
 
-I compared truss layouts and material choices based on member count, structural simplicity, deflection, and total weight:
+Brief comparison of truss layouts and material choices based on member count, structural simplicity, deflection, and total weight:
 
 | Option / Iteration | Key Details | Pros | Trade-offs |
 |---|---|---|---|
