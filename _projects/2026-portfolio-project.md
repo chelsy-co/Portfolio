@@ -115,7 +115,7 @@ Uniform load along each truss (span 12 m):
 >I chose circular hollow sections. A tube buckles equally in all directions, and it gives the largest second moment of area per unit of material. 
 
 ## Stress Analysis and Factor of Safety Verification
->To verify the structural safety under the 30 kN total live load (15 kN per truss) plus self-weight (with a 10% joint allowance), I checked each member against both axial yielding using 6061-T6 aluminum properties ($\sigma_y = 240\text{ MPa}$, $E = 70\text{ GPa}$):
+>To verify the structural safety under the 30 kN total live load (15 kN per truss) plus self-weight (with a 10% joint allowance), I checked each member against both axial yielding using 6061-T6 aluminum properties (σy = 240 MPa, E = 70 GPa):
 * **Axial Stress (σ = N / A):** I divided member forces (N) from the structural analysis by each member's cross-sectional area (A) and checked against the yield strength (σy = 240 MPa).
 * **Governing Factor of Safety (FS = 2.26):** Comparing allowable stress against calculated member stress gives a minimum factor of safety of 2.26, which clears the required 2.0 threshold.
 * **Serviceability / Deflection (δmax = 10.22 mm):** My calculated unit-load deflection at midspan is 10.22 mm, which is below the 25 mm limit (I excluded buckling from my calculations because we have not covered it in class yet)
