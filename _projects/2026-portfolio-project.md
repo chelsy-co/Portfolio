@@ -202,8 +202,8 @@ Beyond the calculations that I have already provided, I would evaluate compressi
 I would also look more into the specificities of the pin Connections as my current mass estimate includes a 10% allowance for joints, but further analysis could make this more accurate. 
 
 <div style="border: 1.5px solid #333; border-radius: 6px; padding: 12px 16px; margin: 16px 0; background-color: #f8f9fa;">
-  <strong>Final Design Summary:</strong> 3-panel Warren truss with two verticals (6061-T6 aluminum CHS) | Governing FS = <strong>2.26</strong> (≥ 2.0) | Max midspan deflection = <strong>10.22 mm</strong> (≤ 25 mm) | Total bridge mass = <strong>80.3 kg</strong>.
+  Final Design Summary: 3-panel Warren truss with two verticals (6061-T6 aluminum CHS) | Governing FS = 2.26 (≥ 2.0) | Max midspan deflection = 10.22 mm (≤ 25 mm) | Total bridge mass = 80.3 kg.
 </div>
 
-## AI Disclosure
+**AI Disclosure**
 >AI assistance (Gemini) was used only for website formatting/troubleshooting
