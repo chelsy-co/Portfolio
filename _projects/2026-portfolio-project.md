@@ -36,12 +36,17 @@ I compared multiple bridge designs and material choices. Although the final desi
 3. Joints are ideal pins 
 
 ## Initial Sketches
+
 ![Four initial truss sketches]({{ '/assets/images/Proposed_trusses.png' | relative_url }})
+
 <small>*Figure 1: Proposed trusses span 12 m and are 2.0 m in height.*</small>
 
 ## Final Proposed Truss Geometry
+
 **Dimensioned Engineering Drawing**
-![Dimensioned engineering drawing](/assets/images/final_truss.jpeg)
+
+![Dimensioned engineering drawing]({{ '/assets/images/final_truss.jpeg' | relative_url }})
+
 <small>*Figure 2: Dimensioned engineering drawing with all dimensions given in m.*</small>
 
 **Calculating the load on each truss**
@@ -58,7 +63,9 @@ Uniform load along each truss (span 12 m):
 | I | 12 | 2 m | 1.25 × 2 = 2.5 kN |
 
 ## Free-body Diagrams
-![Free-body diagram of one of the two trusses](/assets/images/live_load_FBD.jpeg)
+
+![Free-body diagram of one of the two trusses]({{ '/assets/images/live_load_FBD.jpeg' | relative_url }})
+
 <small>*Figure 3: Free-body diagram of one of the two trusses (live load only). All loads given in kN*</small>
 
 **Calculating the reaction forces**
@@ -72,11 +79,15 @@ Uniform load along each truss (span 12 m):
 >By symmetry: Ay = Iy = 15 / 2 = 7.5 kN
 
 **Method of joints (live load only)**
-![Method of joints](/assets/images/method_of_joints.jpeg)
+
+![Method of joints]({{ '/assets/images/method_of_joints.jpeg' | relative_url }})
+
 <small>*Figure 4: Method of joints calculations with live-load joint loads of 2.5 kN at A and I and 5.0 kN at C and F.*</small>
 
 **Complete Member-force Analysis**
-![Member-force Analysis](/assets/images/member_analysis.jpeg)
+
+![Member-force Analysis]({{ '/assets/images/member_analysis.jpeg' | relative_url }})
+
 <small>*Figure 5: Complete Member-force Analysis (blue = tension, red = compression, dashed = zero-force member).*</small>
 
 ## Material and Cross-section Selection Justification
