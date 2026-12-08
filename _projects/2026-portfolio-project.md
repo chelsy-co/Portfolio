@@ -123,7 +123,7 @@ Uniform load along each truss (span 12 m):
 >I chose circular hollow sections. A tube buckles equally in all directions, and it gives the largest second moment of area per unit of material. 
 
 ## Stress Analysis and Factor of Safety Verification
-To verify the structural safety under the 30 kN total live load (15 kN per truss) plus self-weight (with a 10% joint allowance), I checked each member against both axial yielding using 6061-T6 aluminum properties (σy = 240 MPa, E = 70 GPa):
+To verify the structural safety under the 30 kN total live load (15 kN per truss) plus self-weight (with a 10% joint allowance), I calculated the axial stress in each member and calculated the factor of safety against yielding using 6061-T6 aluminum properties (σy = 240 MPa, E = 70 GPa).
 
 * **Axial Stress (σ = abs(N) / A):** I calculated the axial member force (N) divided by cross-sectional area (A). For example, member **CF** (N = 10.31 kN = 10,310 N, A = 254 mm²) has an axial stress of σ = 10,310 / 254 = 40.59 MPa.
 * **Yielding Factor of Safety (FS = σy / σmax):** Comparing the 240 MPa yield strength against the highest axial stress (40.59 MPa in member **CF**) gives a minimum axial-yielding factor of safety of 5.91, which exceeds the required 2.0 minimum.
@@ -213,7 +213,7 @@ Calculations made using the unit-load method
 
 * **Single truss weight:** W_truss = 395.5 N (0.396 kN)
 * **Two trusses (full bridge weight):** W_bridge = 2 × 395.5 N = 791.0 N (0.791 kN)
-* **Total structural mass:** m = 791.0 N / 9.81 m/s² = 80.6 kg (including the 10% joint allowance)
+* **Estimated mass of both trusses:** m = 791.0 N / 9.81 m/s² = 80.6 kg (including the 10% joint allowance)
 
 Each member's weight (including the 10% joint allowance) was split equally between its two end joints and added to the live load (0.3955 kN self-weight + 15.0 kN live load = 15.3955 kN per truss, giving support reactions Ay = Iy = 7.6978 kN). Re-solving the method of joints with these gives the member forces (N) used in the deflection and stress checks.
 
