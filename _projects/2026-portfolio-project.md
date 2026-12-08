@@ -248,7 +248,7 @@ Initially, in Figure 4 I used method-of-joints for the live-load-only case. The 
 
 My 3-panel Warren truss with two verticals in 6061-T6 circular hollow sections keeps the member count low, while maintaining a 5.91 factor of safety, keeps midspan deflection at 10.22 mm, and totals 80.6 kg across both trusses (including the 10% joint allowance). 
 
-Beyond the calculations that I have already provided, I would evaluate compression buckling to verify critical buckling loads for all compression members—especially the top chord and the inclined end posts.
+Beyond the calculations that I have already provided, I would evaluate compression buckling to verify critical buckling loads for all compression members, especially the top chord and the inclined end posts.
 I would also look more into the specifics of the pin connections as my current mass estimate includes a 10% allowance for joints, but further analysis could make this more accurate. 
 
 <div style="border: 1.5px solid #333; border-radius: 6px; padding: 12px 16px; margin: 16px 0; background-color: #f8f9fa;">
