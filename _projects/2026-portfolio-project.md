@@ -254,6 +254,3 @@ I would also look more into the specifics of the pin connections as my current m
 <div style="border: 1.5px solid #333; border-radius: 6px; padding: 12px 16px; margin: 16px 0; background-color: #f8f9fa;">
   <strong>Final Design Summary:</strong> 3-panel Warren truss with two verticals (6061-T6 aluminum CHS) | Governing FS = 5.91 (≥ 2.0) | Max midspan deflection = 10.22 mm (≤ 25 mm) | Total bridge mass = 80.6 kg.
 </div>
-
-**AI Disclosure**
->AI assistance (Gemini) was used only for website formatting/troubleshooting
