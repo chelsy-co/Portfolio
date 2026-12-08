@@ -16,9 +16,9 @@ The Ithaca community is planning to construct a lightweight pedestrian bridge ac
 |---|---|---|
 | Bridge span / Truss height / Bridge width | 12 m / 2.0 - 3.0 m / 2.0 m | 12 m / 2.0 m / 2.0 m |
 | Maximum vertical load | 30 kN total | 30 kN live load + self-weight |
-| Minimum factor of safety | 2.0 | 2.26 |
+| Minimum factor of safety | 2.0 | 5.91 |
 | Maximum deflection | 25 mm | 10.22 mm |
-| Total mass | minimize | 80.3 kg (both trusses, with a 10 % allowance for joints) |
+| Total mass | minimize | 80.6 kg (both trusses, with a 10 % allowance for joints) |
 
 I compared multiple bridge designs and material choices. Although the final design I chose is not the  lightest option, I chose this one for the reasons justified in a later section. 
 
@@ -50,7 +50,7 @@ I compared multiple bridge designs and material choices. Although the final desi
 | Pratt Truss | Up to 21 members | Common truss layout for this purpose | More members and joints for a 12 m span |
 | Warren Truss (no verticals) | 11–15 members | Fewer members, straightforward geometry | Longer 4 m top-chord segments |
 | A992 Steel Equivalent | Same truss layout in steel (σy = 345 MPa, E = 200 GPa, ρ = 7860 kg/m³) | Higher stiffness (E) and yield strength | ~2.7× heavier due to higher density (ρ) |
-| Final: 3-Panel Warren + 2 Verticals (6061-T6 CHS) | 12 m span, 2.0 m height, round tubes, 80.3 kg total | Clean load path, FS = 2.26, δ = 10.22 mm | Slightly above bare-minimum theoretical weight, but meets all targets |
+| Final: 3-Panel Warren + 2 Verticals (6061-T6 CHS) | 12 m span, 2.0 m height, round tubes, 80.6 kg total | Clean load path, FS = 5.91, δ = 10.22 mm | Slightly above bare-minimum theoretical weight, but meets all targets |
 
 
 ## Final Proposed Truss Geometry
@@ -124,14 +124,15 @@ Uniform load along each truss (span 12 m):
 
 ## Stress Analysis and Factor of Safety Verification
 >To verify the structural safety under the 30 kN total live load (15 kN per truss) plus self-weight (with a 10% joint allowance), I checked each member against both axial yielding using 6061-T6 aluminum properties (σy = 240 MPa, E = 70 GPa):
-* **Axial Stress (σ = N / A):** I divided member forces (N) from the structural analysis by each member's cross-sectional area (A) and checked against the yield strength (σy = 240 MPa).
-* **Governing Factor of Safety (FS = 2.26):** Comparing allowable stress against calculated member stress gives a minimum factor of safety of 2.26, which clears the required 2.0 threshold.
-* **Serviceability / Deflection (δmax = 10.22 mm):** My calculated unit-load deflection at midspan is 10.22 mm, which is below the 25 mm limit (I excluded buckling from my calculations because we have not covered it in class yet)
+* **Axial Stress (σ = |N| / A):** I calculated the axial member force (N) divided by cross-sectional area (A). For example, member **CF** (N = 10.31 kN = 10,310 N, A = 254 mm²) has an axial stress of σ = 10,310 / 254 = 40.59 MPa.
+* **Yielding Factor of Safety (FS = σy / σmax):** Comparing the 240 MPa yield strength against the highest axial stress (40.59 MPa in member **CF**) gives a minimum axial-yielding factor of safety of 5.91, which exceeds the required 2.0 minimum.
+* **Deflection (δmax = 10.22 mm):** Unit-load deflection at midspan is 10.22 mm, below the 25 mm limit. *(Buckling is not included in these calculations since it has not been covered yet.)*
 
-| Check Type | Criterion / Limit | Design Result | Passes criteria? |
+| Check Type | Criterion / Limit | Design Result | Status |
 |---|---|---|---|
-| **Axial Stress / Yielding** | σ ≤ 240 MPa (6061-T6) | Governing FS = 2.26 | Yes! (≥ 2.0) |
-| **Midspan Deflection** | δmax ≤ 25 mm | 10.22 mm (unit-load method) | Yes! (≤ 25 mm) |
+| **Axial Stress / Yielding** | σ ≤ 240 MPa (6061-T6) | Governing FS = 5.91 (member CF) | Pass (≥ 2.0) |
+| **Midspan Deflection** | δmax ≤ 25 mm | 10.22 mm (unit-load method) | Pass (≤ 25 mm) |
+
 
 ## Vertical Deflection 
 Calculations made using the unit-load method 
@@ -174,35 +175,69 @@ Calculations made using the unit-load method
   <p>g = 9.81 m/s²</p>
   <p>1.10 = allowance for joints</p>
 </div>
+
+**Example calculations:**
   <p><strong>Member AC</strong> (42.4 × 2.5 mm tube, A = 313 mm², L = 4.00 m):</p>
         
 <div style="margin-left: 2em;">
-  <p>W    = 2710 × 0.000313 × 4.00 × 9.81 × 1.10      = 36.7 N     ->  18.3 N to each end joint</p>
+  <p>W    = 2710 × 0.000313 × 4.00 × 9.81 × 1.10      = 36.6 N     ->  18.3 N to each end joint</p>
 </div>
 
   <p><strong>Member AB</strong> (76.1 × 2.0 mm tube, A = 466 mm², L = 2.83 m):</p>
 <div style="margin-left: 2em;">
-  <p>W    = 2710 × 0.000466 × 2.83 × 9.81 × 1.10      = 36.7 N     ->  19.3 N to each end joint</p>
+  <p>W    = 2710 × 0.000466 × 2.83 × 9.81 × 1.10      = 38.6 N     ->  19.3 N to each end joint</p>
 </div>
 
+> **All Member Weights**
 
-Self-weight at A = 18.3 + 19.3 = 37.6 N
+| Member | Area (mm²) | Length (m) | Weight (N) |
+|---|---|---|---|
+| AC | 313 | 4.00 | 36.6 |
+| CF | 254 | 4.00 | 29.7 |
+| FI | 313 | 4.00 | 36.6 |
+| AB | 466 | 2.83 | 38.6 |
+| HI | 466 | 2.83 | 38.6 |
+| BC | 245 | 2.83 | 20.3 |
+| CE | 366 | 2.83 | 30.3 |
+| EF | 366 | 2.83 | 30.3 |
+| FH | 245 | 2.83 | 20.3 |
+| BD | 366 | 2.00 | 21.4 |
+| DE | 366 | 2.00 | 21.4 |
+| EG | 366 | 2.00 | 21.4 |
+| GH | 366 | 2.00 | 21.4 |
+| CD | 245 | 2.00 | 14.3 |
+| FG | 245 | 2.00 | 14.3 |
+| **Total** | | | **395.5** |
+<small>***Used same calculations to find weight of all members.*</small> 
 
->Joint load at A  = 2500 + 37.6  = 2537.6 N = 2.54 kN
+* **Single truss weight:** W_truss = 395.5 N (0.396 kN)
+* **Two trusses (full bridge weight):** W_bridge = 2 × 395.5 N = 791.0 N (0.791 kN)
+* **Total structural mass:** m = 791.0 N / 9.81 m/s² = 80.6 kg (including the 10% joint allowance)
 
-<small>***Use same method to find weight of all members.*</small> 
+Each member's weight (including the 10% joint allowance) was split equally between its two end joints and added to the live load (0.3955 kN self-weight + 15.0 kN live load = 15.3955 kN per truss, giving support reactions Ay = Iy = 7.6978 kN). Re-solving the method of joints with these gives the member forces (N) used in the deflection and stress checks.
 
->Summing over all members gives 0.396 kN per truss and 0.791 kN for the bridge (about 2.6 % of the live load).
+| Joint | Live Load (kN) | Self-Weight (kN) | Combined Load (kN) |
+|---|---|---|---|
+| A | 2.5000 | 0.0376 | 2.5376 |
+| B | 0 | 0.0401 | 0.0401 |
+| C | 5.0000 | 0.0656 | 5.0656 |
+| D | 0 | 0.0286 | 0.0286 |
+| E | 0 | 0.0517 | 0.0517 |
+| F | 5.0000 | 0.0656 | 5.0656 |
+| G | 0 | 0.0286 | 0.0286 |
+| H | 0 | 0.0401 | 0.0401 |
+| I | 2.5000 | 0.0376 | 2.5376 |
+| **Total** | **15.0000** | **0.3955** | **15.3955** |
 
 ### Final Design Reflection and Engineering Recommendations
 
-My 3-panel Warren truss with two verticals in 6061-T6 circular hollow sections keeps the member count low, while maintaining a 2.26 factor of safety, keeps midspan deflection at 10.22 mm, and totals 80.3 kg across both trusses (including the 10% joint allowance). 
+My 3-panel Warren truss with two verticals in 6061-T6 circular hollow sections keeps the member count low, while maintaining a 5.91 factor of safety, keeps midspan deflection at 10.22 mm, and totals 80.6 kg across both trusses (including the 10% joint allowance). 
 
 Beyond the calculations that I have already provided, I would evaluate compression buckling to verify critical buckling loads for all compression members—especially the top chord and the inclined end posts.
-I would also look more into the specificities of the pin Connections as my current mass estimate includes a 10% allowance for joints, but further analysis could make this more accurate. 
+I would also look more into the specificities of the pin connections as my current mass estimate includes a 10% allowance for joints, but further analysis could make this more accurate. 
 
 <div style="border: 1.5px solid #333; border-radius: 6px; padding: 12px 16px; margin: 16px 0; background-color: #f8f9fa;">
-  Final Design Summary: 3-panel Warren truss with two verticals (6061-T6 aluminum CHS) | Governing FS = 2.26 (≥ 2.0) | Max midspan deflection = 10.22 mm (≤ 25 mm) | Total bridge mass = 80.3 kg.
+  <strong>Final Design Summary:</strong> 3-panel Warren truss with two verticals (6061-T6 aluminum CHS) | Governing FS = 5.91 (≥ 2.0) | Max midspan deflection = 10.22 mm (≤ 25 mm) | Total bridge mass = 80.6 kg.
 </div>
 
 **AI Disclosure**
