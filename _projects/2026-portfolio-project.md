@@ -129,7 +129,7 @@ To verify the structural safety under the 30 kN total live load (15 kN per truss
 * **Yielding Factor of Safety (FS = σy / σmax):** Comparing the 240 MPa yield strength against the highest axial stress (40.59 MPa in member **CF**) gives a minimum axial-yielding factor of safety of 5.91, which exceeds the required 2.0 minimum.
 * **Serviceability / Deflection (δmax = 10.22 mm):** Unit-load deflection at midspan is 10.22 mm, below the 25 mm limit. *(Buckling is not included in these calculations since it has not been covered yet.)*
 
-| Check Type | Criterion / Limit | Design Result | Status |
+|  | Limit | Result | Status |
 | --- | --- | --- | --- |
 | **Axial Stress / Yielding** | σ ≤ 240 MPa (6061-T6) | Governing FS = 5.91 (member CF) | Pass (≥ 2.0) |
 | **Midspan Deflection** | δmax ≤ 25 mm | 10.22 mm (unit-load method) | Pass (≤ 25 mm) |
