@@ -123,16 +123,16 @@ Uniform load along each truss (span 12 m):
 >I chose circular hollow sections. A tube buckles equally in all directions, and it gives the largest second moment of area per unit of material. 
 
 ## Stress Analysis and Factor of Safety Verification
->To verify the structural safety under the 30 kN total live load (15 kN per truss) plus self-weight (with a 10% joint allowance), I checked each member against both axial yielding using 6061-T6 aluminum properties (σy = 240 MPa, E = 70 GPa):
-* **Axial Stress (σ = |N| / A):** I calculated the axial member force (N) divided by cross-sectional area (A). For example, member **CF** (N = 10.31 kN = 10,310 N, A = 254 mm²) has an axial stress of σ = 10,310 / 254 = 40.59 MPa.
+To verify the structural safety under the 30 kN total live load (15 kN per truss) plus self-weight (with a 10% joint allowance), I checked each member against both axial yielding using 6061-T6 aluminum properties (σy = 240 MPa, E = 70 GPa):
+
+* **Axial Stress (σ = abs(N) / A):** I calculated the axial member force (N) divided by cross-sectional area (A). For example, member **CF** (N = 10.31 kN = 10,310 N, A = 254 mm²) has an axial stress of σ = 10,310 / 254 = 40.59 MPa.
 * **Yielding Factor of Safety (FS = σy / σmax):** Comparing the 240 MPa yield strength against the highest axial stress (40.59 MPa in member **CF**) gives a minimum axial-yielding factor of safety of 5.91, which exceeds the required 2.0 minimum.
-* **Deflection (δmax = 10.22 mm):** Unit-load deflection at midspan is 10.22 mm, below the 25 mm limit. *(Buckling is not included in these calculations since it has not been covered yet.)*
+* **Serviceability / Deflection (δmax = 10.22 mm):** Unit-load deflection at midspan is 10.22 mm, below the 25 mm limit. *(Buckling is not included in these calculations since it has not been covered yet.)*
 
 | Check Type | Criterion / Limit | Design Result | Status |
 | --- | --- | --- | --- |
 | **Axial Stress / Yielding** | σ ≤ 240 MPa (6061-T6) | Governing FS = 5.91 (member CF) | Pass (≥ 2.0) |
 | **Midspan Deflection** | δmax ≤ 25 mm | 10.22 mm (unit-load method) | Pass (≤ 25 mm) |
-
 
 ## Vertical Deflection 
 Calculations made using the unit-load method 
@@ -219,16 +219,16 @@ Each member's weight (including the 10% joint allowance) was split equally betwe
 
 | Joint | Live Load (kN) | Self-Weight (kN) | Combined Load (kN) |
 |---|---|---|---|
-| A | 2.5000 | 0.0376 | 2.5376 |
+| A | 2.5 | 0.0376 | 2.5376 |
 | B | 0 | 0.0401 | 0.0401 |
-| C | 5.0000 | 0.0656 | 5.0656 |
+| C | 5.0 | 0.0656 | 5.0656 |
 | D | 0 | 0.0286 | 0.0286 |
 | E | 0 | 0.0517 | 0.0517 |
-| F | 5.0000 | 0.0656 | 5.0656 |
+| F | 5.0 | 0.0656 | 5.0656 |
 | G | 0 | 0.0286 | 0.0286 |
 | H | 0 | 0.0401 | 0.0401 |
-| I | 2.5000 | 0.0376 | 2.5376 |
-| **Total** | **15.0000** | **0.3955** | **15.3955** |
+| I | 2.5 | 0.0376 | 2.5376 |
+| **Total** | **15.0** | **0.3955** | **15.3955** |
 
 ### Final Design Reflection and Engineering Recommendations
 
