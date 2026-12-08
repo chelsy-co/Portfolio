@@ -129,7 +129,7 @@ Uniform load along each truss (span 12 m):
 * **Deflection (δmax = 10.22 mm):** Unit-load deflection at midspan is 10.22 mm, below the 25 mm limit. *(Buckling is not included in these calculations since it has not been covered yet.)*
 
 | Check Type | Criterion / Limit | Design Result | Status |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **Axial Stress / Yielding** | σ ≤ 240 MPa (6061-T6) | Governing FS = 5.91 (member CF) | Pass (≥ 2.0) |
 | **Midspan Deflection** | δmax ≤ 25 mm | 10.22 mm (unit-load method) | Pass (≤ 25 mm) |
 
@@ -188,10 +188,10 @@ Calculations made using the unit-load method
   <p>W    = 2710 × 0.000466 × 2.83 × 9.81 × 1.10      = 38.6 N     ->  19.3 N to each end joint</p>
 </div>
 
-> **All Member Weights**
+**All Member Weights**
 
 | Member | Area (mm²) | Length (m) | Weight (N) |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | AC | 313 | 4.00 | 36.6 |
 | CF | 254 | 4.00 | 29.7 |
 | FI | 313 | 4.00 | 36.6 |
@@ -208,7 +208,8 @@ Calculations made using the unit-load method
 | CD | 245 | 2.00 | 14.3 |
 | FG | 245 | 2.00 | 14.3 |
 | **Total** | | | **395.5** |
-<small>***Used same calculations to find weight of all members.*</small> 
+
+<small>*Used same calculations to find weight of all members.*</small>
 
 * **Single truss weight:** W_truss = 395.5 N (0.396 kN)
 * **Two trusses (full bridge weight):** W_bridge = 2 × 395.5 N = 791.0 N (0.791 kN)
