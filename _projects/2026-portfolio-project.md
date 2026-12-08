@@ -232,9 +232,9 @@ Each member's weight (including the 10% joint allowance) was split equally betwe
 
 **Final Member Forces (Combined Live Load + Self-Weight)**
 
-Initially, in Figure 4 I used method-of-joints for the live-load-only case. The table below shows the final axial member forces I got when combining the 15.0 kN per-truss live load with the 0.3955 kN structural self-weight (`Ay = Iy = 7.6978 kN`), which are the values used in the stress and unit-load deflection calculations:
+Initially, in Figure 4 I used method-of-joints for the live-load-only case. The table below shows the final axial member forces I got when combining the 15.0 kN per-truss live load with the 0.3955 kN structural self-weight (Ay = Iy = 7.6978 kN), which are the values used in the stress and unit-load deflection calculations:
 
-| Member | Final Force N (kN) | Condition |
+| Member | Final Force (kN) |  |
 | --- | --- | --- |
 | AC, FI | +5.16 | Tension |
 | CF | +10.31 | Tension |
