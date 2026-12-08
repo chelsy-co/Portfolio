@@ -94,7 +94,7 @@ Uniform load along each truss (span 12 m):
 
 ![Method of joints]({{ '/assets/images/method_of_joints.jpeg' | relative_url }})
 
-<small>*Figure 4: Method of joints calculations with live-load joint loads of 2.5 kN at A and I and 5.0 kN at C and F.*</small>
+<small>*Figure 4: Initial Method-of-Joints Analysis (Pedestrian Live Load Only).*</small>
 
 **Complete Member-force Analysis**
 
@@ -229,6 +229,20 @@ Each member's weight (including the 10% joint allowance) was split equally betwe
 | H | 0 | 0.0401 | 0.0401 |
 | I | 2.5 | 0.0376 | 2.5376 |
 | **Total** | **15.0** | **0.3955** | **15.3955** |
+
+**Final Member Forces (Combined Live Load + Self-Weight)**
+
+Initially, in Figure 4 I used method-of-joints for the live-load-only case. The table below shows the final axial member forces I got when combining the 15.0 kN per-truss live load with the 0.3955 kN structural self-weight (`Ay = Iy = 7.6978 kN`), which are the values used in the stress and unit-load deflection calculations:
+
+| Member | Final Force N (kN) | Condition |
+| --- | --- | --- |
+| AC, FI | +5.16 | Tension |
+| CF | +10.31 | Tension |
+| AB, HI | -7.30 | Compression |
+| BC, FH | +7.24 | Tension |
+| BD, DE, EG, GH | -10.28 | Compression |
+| CE, EF | -0.04 | Near-zero / Compression |
+| CD, FG | 0.00 | Zero-force member |
 
 ### Final Design Reflection and Engineering Recommendations
 
