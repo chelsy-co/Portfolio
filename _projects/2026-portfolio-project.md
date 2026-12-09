@@ -3,7 +3,8 @@ layout: project
 title: Designing a Lightweight Pedestrian Truss Bridge
 description: ENGRD 2020 - Portfolio Problem
 technologies:
-  - Truss analysis, Method of joints
+  - Truss analysis, Method of joints, Unit-load method
+
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/cover.jpg
 imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
